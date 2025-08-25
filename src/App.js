@@ -69,12 +69,12 @@ function App() {
 
         const networkId = await web3Provider.getNetwork();
 
-        // Check if connected to Hyperion Testnet (chainId 2810)
-        if (networkId.chainId !== 133717) {
+        // Check if connected to Hyperliquid Testnet (chainId 998)
+        if (networkId.chainId !== 998) {
           setNetworkError({
             currentNetwork: networkId.name,
             currentChainId: networkId.chainId,
-            requiredChainId: 133717,
+            requiredChainId: 998,
           });
           return;
         } else {
@@ -285,7 +285,7 @@ function App() {
     try {
       await window.ethereum.request({
         method: "wallet_switchEthereumChain",
-        params: [{ chainId: "0x20A55" }], // chainId for Hyperion Testnet: 133717
+        params: [{ chainId: "0x3E6" }], // chainId for Hyperliquid Testnet: 998
       });
     } catch (error) {
       // This error code indicates that the chain has not been added to MetaMask
@@ -304,17 +304,15 @@ function App() {
         method: "wallet_addEthereumChain",
         params: [
           {
-            chainId: "0x20A55",
-            chainName: "Hyperion Testnet",
+            chainId: "0x3E6",
+            chainName: "Hyperliquid Testnet",
             nativeCurrency: {
-              name: "METIS",
-              symbol: "hMETIS",
+              name: "Hyperliquid",
+              symbol: "HYPE",
               decimals: 18,
             },
-            rpcUrls: ["https://hyperion-testnet.metisdevops.link"],
-            blockExplorerUrls: [
-              "https://hyperion-testnet-explorer.metisdevops.link/",
-            ],
+            rpcUrls: ["http://rpc.hyperliquid-testnet.xyz/evm"],
+            blockExplorerUrls: ["https://app.hyperliquid-testnet.xyz/explorer"],
           },
         ],
       });
