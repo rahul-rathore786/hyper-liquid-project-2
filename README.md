@@ -2,7 +2,7 @@
 
 ## 🔗 Live Website
 
-- Visit the [live version](https://no-risk-pot-hyper.vercel.app/)
+- Visit the [live version](https://no-risk-hyper-pot.vercel.app/)
 
 - Presentation [Click Here](https://www.youtube.com/watch?v=MwpnkbAAaoQ)
 
