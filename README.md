@@ -117,17 +117,17 @@ frontend/
 
 ### Network
 
-- The dApp targets the Hyperion Testnet. If you are on another network, the app will prompt you to switch or add the network automatically.
-- You may need some test COIN on Hyperion Testnet to perform transactions.
+- The dApp targets the Hyperliquid Testnet. If you are on another network, the app will prompt you to switch or add the network automatically.
+- You may need some test COIN on Hyperliquid Testnet to perform transactions.
 
-## 📜 Deployed Contracts (Hyperion Testnet)
+## 📜 Deployed Contracts (Hyperliquid Testnet)
 
 Contracts are already deployed. You can verify them on the explorer below:
 
-- Coin: `0xfe0C32da50e19c146df542e32FE6473a46bB0D63`
-  - Explorer: https://hyperion-testnet-explorer.metisdevops.link/address/0xfe0C32da50e19c146df542e32FE6473a46bB0D63
-- ZeroLossLottery: `0x4e5156FC83669B999FeC29981A5363CE6D1021b9`
-  - Explorer: https://hyperion-testnet-explorer.metisdevops.link/address/0x4e5156FC83669B999FeC29981A5363CE6D1021b9
+| Contract Name   | Address                                      |
+| --------------- | -------------------------------------------- |
+| Coin            | `0x21b2E48F89B3697e8Eb01f86A23695e404B01A04` |
+| ZeroLossLottery | `0x50E059fd1E9565d076D09373583fB6268c61Dc46` |
 
 > Note: The frontend reads addresses from `frontend/src/artifacts/addresses.json`.
 
